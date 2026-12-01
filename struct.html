@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Magic 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+    <div class="hearts" id="hearts"></div>
+
+    <main class="birthday-card">
+
+        <p class="top-text">✨ A SPECIAL DAY FOR SOMEONE SPECIAL ✨</p>
+
+        <h1>Happy Birthday! Rajii....</h1>
+
+        <h2 id="friendName">Dear Best Friend ❤️</h2>
+
+        <p class="subtitle">
+            Today is all about you.
+            Get ready for a little magic!
+        </p>
+
+        <!-- Gift box -->
+        <div class="gift-area">
+            <div class="gift" id="gift" onclick="openGift()">
+                <div class="gift-lid" id="giftLid"></div>
+                <div class="gift-box">
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift-bow">🎀</div>
+            </div>
+            <p id="giftHint">Tap the gift to open your surprise 🎁</p>
+        </div>
+
+        <!-- Surprise message -->
+        <section id="surprise" class="hidden">
+            <h2>💌 A Message For You</h2>
+
+            <p>
+                You are one of the most wonderful people
+                in my life. May your days be filled with
+                happiness, laughter, success and endless
+                beautiful memories.Love you maaa all your
+                goals comes true
+
+                Thank you for being an amazing friend!
+            </p>
+
+            <h3>Stay Strong Always! 💖</h3>
+        </section>
+
+        <!-- Birthday cake -->
+        <div class="cake-area">
+            <div class="cake">🎂</div>
+            <h2>Make a Birthday Wish!</h2>
+            <p>Click below to blow the candles ✨</p>
+            <button onclick="blowCandles()" id="candleButton">
+                Blow Candles 🕯️
+            </button>
+            <p id="wishMessage"></p>
+        </div>
+
+        <button class="celebrate-btn" onclick="celebrate()">
+            Celebrate 🎊
+        </button>
+
+        <footer>
+            Made with ❤️ just for you
+        </footer>
+
+    </main>
+
+    <script src="interactive.js"></script>
+</body>
+
+</html>
